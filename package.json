@@ -1,0 +1,11 @@
+{
+  "name": "dbt-custom-materializations",
+  "version": "0.0.0-development",
+  "description": "Custom dbt materializations for Redshift and Snowflake",
+  "private": true,
+  "devDependencies": {
+    "semantic-release": "^24.0.0",
+    "@semantic-release/changelog": "^6.0.0",
+    "@semantic-release/git": "^10.0.0"
+  }
+}
